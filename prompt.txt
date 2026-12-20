@@ -1,0 +1,1 @@
+Build entry 1 for the make.fun bounty "One Image: Santa's Reindeer Caught Napping on the Job": a program that writes one wordless image of Santa's reindeer napping on Christmas Eve, harness half-fastened with the sleigh waiting, to MAKEFUN_OUTPUT_DIR/entry.png.
